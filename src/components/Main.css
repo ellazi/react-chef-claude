@@ -22,5 +22,33 @@
 }
 
 .form-button:hover {
-  background-color: #cd1c77;
+  background-color: #ec596f;
+}
+
+.get-recipe-container {
+  background-color: #dbdbd3;
+  padding: 1.5rem;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+  align-items: center;
+  margin-top: 4rem;
+}
+
+.get-recipe-container h3 {
+  margin: 0;
+}
+
+.get-recipe-container button {
+  background-color: #ffc4cd;
+  border: 2px solid white;
+  border-radius: 10px;
+  padding: 2rem 5rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.get-recipe-container button:hover {
+  background-color: #ec596f;
 }
